@@ -1,8 +1,0 @@
-strContent = <b>Mod được tạo bởi</b> <color=#FFD700><b>roloc123</b></color>
-hasCancelBtn = true
-onConfirm = https://t.me/roloc123
-onCancel = https://t.me/roloc123
-confirmStr = Telegram
-cancelStr = Telegram
-titleStr = ROLOC123 MOD
-isShowCloseBtn = true
